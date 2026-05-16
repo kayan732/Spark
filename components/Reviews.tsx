@@ -122,7 +122,7 @@ export default function Reviews() {
             <span className="text-copper-gradient">Measured in revenue.</span>
           </h2>
           <p data-reveal className="mx-auto mt-5 max-w-xl text-balance text-sm leading-relaxed text-mute md:text-base">
-            A few words from founders and operators we've grown alongside.
+            A few words from founders and operators we&rsquo;ve grown alongside.
           </p>
           <p data-reveal className="mt-3 text-[10px] uppercase tracking-ultra text-mute/60">
             Sample testimonials — replace with verified quotes.
