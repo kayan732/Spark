@@ -1,0 +1,19 @@
+SPARK LOGO ASSET
+=================
+
+Drop the supplied logo file here as:
+
+    /public/spark-logo.png
+
+Specs:
+- Transparent PNG (alpha channel)
+- Square (or close to square) canvas
+- High resolution (1024×1024 or larger)
+- Includes the full mark: copper arrow/checkmark + SPARK wordmark + 5 service icons
+
+The 3D LogoStage component will:
+  1. Try to load /spark-logo.png
+  2. If missing, fall back to a procedural copper checkmark texture so the
+     site still renders cleanly during development.
+
+You can delete this placeholder file once the real logo is in place.
